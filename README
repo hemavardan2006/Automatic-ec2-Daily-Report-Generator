@@ -1,0 +1,25 @@
+PROJECT OVERVIEW
+This project automates the monitoring of AWS EC2 instances using AWS CLI and Bash scripting. It collects EC2 instance information, including Instance IDs and their current states (Running, Stopped, etc.), and generates a daily report automatically.
+Linux Crontab is used to schedule the script to execute every day at 8:00 AM without manual intervention.
+
+OBJECTIVES:
+Automate AWS EC2 instance monitoring.
+Retrieve EC2 instance IDs and their current states.
+Generate daily reports automatically.
+Schedule scripts using Linux Crontab.
+Reduce manual effort in checking EC2 instance status.
+
+PROJECT ARCHITECTURE:
+Crontab triggers the Bash script every day at 8:00 AM.
+Bash script retrieves the current date.
+AWS CLI connects to AWS and retrieves EC2 instance information.
+Instance IDs and their states are collected.
+The report is saved in a text file named daily.txt.
+
+KEY LEARNING:
+AWS CLI configuration and authentication.
+AWS EC2 instance monitoring.
+Bash scripting and automation.
+Linux file handling and redirection.
+Crontab scheduling.
+Automating repetitive cloud administration tasks.
