@@ -1,0 +1,10 @@
+
+#!/bin/bash
+date=$(date +"%Y-%m-%d")
+report="daily.txt"
+echo "Date: $date" > "$report"
+aws ec2 describe-instances \
+--query "Reservations[*].Instances[*].[InstanceId,State.Name]" \
+--region us-east-1 \
+--output table >> "$report"
+echo "Report generated: $report"
